@@ -1,7 +1,9 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    /*
+
+    /* -----exo1-----------
+
     public static void main(String[] args) {
 
         Personne Personne1 = new Personne();
@@ -14,18 +16,42 @@ public class Main {
     }
     */
 
+    /* -----exo2----------- 
     public static void main(String[] args) {
 
-        Point mon1erPoint = new Point('A', 2.9);
+        Point mon1erPoint = new Point();
+        mon1erPoint.initialiser('A', 2.9);
         mon1erPoint.afficherPoint();
-        mon1erPoint.translate(4);
+        mon1erPoint.translate(4.9);
         mon1erPoint.afficherPoint();
         
-        Point mon2emePoint = new Point(mon1erPoint.nom, mon1erPoint.abscisse);
+        Point mon2emePoint = new Point();
+        mon2emePoint.initialiser(mon1erPoint);
 
         System.out.println("2-eme point:");
         mon2emePoint.afficherPoint();
     }
-    
+   */ 
+
+   /*---------exo3 -----
+
+
+
+
+   public static void main(String[] args) {
+
+       Pointa p1 = new Pointa('A', 2.9);
+
+       System.out.println("Avant translation :");
+       p1.afficherPoint();
+
+       p1.translate(4.9);
+
+       System.out.println("Après translation :");
+       p1.afficherPoint();
+   }
+   */
+
+
     
 }
